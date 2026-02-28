@@ -1,5 +1,5 @@
 the  .en file is:
-GEMINI_API_KEY=
+GEMINI_API_KEY=gemini api key,
 PYTHON_BACKEND_URL=http://127.0.0.1:8000/extract
 PYTHON_EMOTION_BACKEND_URL=http://127.0.0.1:8000/analyze-emotion
 
@@ -17,3 +17,4 @@ to run frontend:
  npm install
 >> npm run dev
 >>
+
